@@ -39,7 +39,7 @@ layout: default
 					<ul>
 						{%- for r in page.researchers -%}
 							<li>
-								{% include person.html p=r %}
+								{%- include person.html p=r %}
 							</li>
 						{%- endfor -%}
 					</ul>
@@ -63,11 +63,11 @@ layout: default
 		{%- if page.product[0] -%}
 			<tr>
 				<td> Products </td>
-				<td> 
+				<td>
 					<ul>
 						{%- for p in page.product -%}
 							<li>{{ p | escape }}</li>
-						{%- endfor -%} 
+						{%- endfor -%}
 				</ul>
 				</td>
 			</tr>
@@ -80,7 +80,7 @@ layout: default
 		{%- if page.versions[0] -%}
 			<tr>
 				<td>  Versions </td>
-				<td> 
+				<td>
 					<ul>
 						{%- for v in page.versions -%}
 							<li>{{ v | escape }}</li>
@@ -120,7 +120,7 @@ layout: default
 				Last modified
 			</td>
 			<td>
-				{{ page.last_modified_at | date: "%d %b %Y %H:%M %Z"}}
+				{{- page.last_modified_at | date: "%d %b %Y %H:%M %Z"}}
 			</td>
 		</tr>
 	</tbody>

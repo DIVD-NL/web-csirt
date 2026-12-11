@@ -36,7 +36,7 @@ Example:
 		{%- for item in site.data.navigation -%}
 			{%- if item.link == "/cases/" -%}
 		    	<li class="menu-item has-children">
-		    		<a href="/cases/" {%- if page.url == item.link %} class="black_url"{%- endif -%}> 
+		    		<a href="/cases/" {%- if page.url == item.link %} class="black_url"{%- endif -%}>
 						Cases <span class="dropdown-icon"></span>
 					</a>
    					<ul class="sub-menu">
@@ -52,7 +52,7 @@ Example:
 			    			{%- endif -%}
 			    		{%- endfor -%}
     					<li class="menu-item">
-				    		<a href="/cases/"> 
+				    		<a href="/cases/">
 								All cases
 							</a>
 	    				</li>
@@ -60,7 +60,7 @@ Example:
 		    	</li>
 			{%- elsif item.link == "/blog/" -%}
 		    	<li class="menu-item has-children">
-		    		<a href="/blog/" {%- if page.url == item.link %} class="black_url"{%- endif -%}> 
+		    		<a href="/blog/" {%- if page.url == item.link %} class="black_url"{%- endif -%}>
 						Blog <span class="dropdown-icon"></span>
 					</a>
    					<ul class="sub-menu">
@@ -86,7 +86,7 @@ Example:
 				{%- endfor -%}
 				{%- assign cveList = cveList | remove_first: "," | split: "," | reverse -%}
 		    	<li class="menu-item has-children">
-		    		<a href="/cves/" {%- if page.url == item.link %} class="black_url"{%- endif -%}> 
+		    		<a href="/cves/" {%- if page.url == item.link %} class="black_url"{%- endif -%}>
 						CVEs <span class="dropdown-icon"></span>
 					</a>
    					<ul class="sub-menu">
@@ -111,7 +111,7 @@ Example:
 		    	</li>
 			{%- elsif item.link == "/faq/" -%}
 		    	<li class="menu-item has-children">
-		    		<a href="/faq/" {%- if page.url == item.link %} class="black_url"{%- endif -%}> 
+		    		<a href="/faq/" {%- if page.url == item.link %} class="black_url"{%- endif -%}>
 						FAQ <span class="dropdown-icon"></span>
 					</a>
    					<ul class="sub-menu">
