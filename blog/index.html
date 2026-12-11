@@ -10,7 +10,7 @@ nav_position: 1
 	<div class="newsitem">
 	  <h3>
 	    <a href="{{ post.url }}">{{ post.title }}</a>
-	    <em>{{ post.date | date_to_long_string }}, by 
+	    <em>{{ post.date | date_to_long_string }}, by
 	    	{% if post.author[0] -%}
 	    		{%- assign first = true -%}
 	    		{%- for post_author in post.author -%}
