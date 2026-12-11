@@ -1,0 +1,14 @@
+{
+  "name": "web-csirt",
+  "private": true,
+  "description": "Front-end libraries vendored into assets/ for csirt.divd.nl, declared here so Dependabot can track them.",
+  "scripts": {
+    "vendor": "cp node_modules/mermaid/dist/mermaid.min.js assets/js/"
+  },
+  "dependencies": {
+    "mermaid": "12.4.1"
+  },
+  "devDependencies": {
+    "html-validate": "11.28.0"
+  }
+}
