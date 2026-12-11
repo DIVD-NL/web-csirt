@@ -7,5 +7,8 @@
   },
   "dependencies": {
     "mermaid": "12.4.1"
+  },
+  "devDependencies": {
+    "html-validate": "11.28.0"
   }
 }

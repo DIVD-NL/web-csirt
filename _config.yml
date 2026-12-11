@@ -76,7 +76,7 @@ exclude:
   - README.md
   - serve*
   - proof.sh
-  - test_it.sh
+  - test_it*
   - update.sh
   - .keep
   - Gemfile

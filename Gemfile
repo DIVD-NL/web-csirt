@@ -15,3 +15,6 @@ gem 'rouge'
 # No longer default gems in recent Ruby versions, but still required by Jekyll 3
 gem 'base64'
 gem 'bigdecimal'
+
+# Used by proof_html.sh to check the built site
+gem 'html-proofer'
