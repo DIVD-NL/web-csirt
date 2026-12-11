@@ -6,7 +6,6 @@ else
 	PORT=4000
 fi
 
-docker pull mrseccubus/github-pages:latest
 if [[ $(uname -a|grep -i microsoft|wc -l) -gt 0 ]]; then
 	IP=$(ip addr show eth0 |grep "inet "|awk '{ print $2 }'|sed 's/\/.*$//')
 	echo "*******************************************************************************************"
@@ -27,13 +26,13 @@ grep Content-Security-Policy _config.yml | \
 		>> _config_livereload.yml
 docker run \
 	--volume="$PWD:/root/project:delegated" \
-	--entrypoint /bin/bash \
+	--entrypoint /bin/sh \
 	--publish $PORT:4000 \
 	--publish 35729:35729 \
-	-ti mrseccubus/github-pages \
+	-ti alpine \
 	-c "
+		apk update && apk upgrade && apk add bash python3 py3-requests ruby ruby-dev ruby-bundler build-base git
 		cd /root/project/;
-		pip install requests
 		if [[ -e Gemfile ]]; then
 			echo \"*** Installing Gems in Gemfile ***\"
 			bundle install 
