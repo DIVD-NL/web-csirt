@@ -17,7 +17,10 @@
 <script src="assets/js/breakpoints.min.js"></script>
 <script src="assets/js/util.js"></script>
 <script src="assets/js/main.js"></script>
+{% comment %} Mermaid is large; only load it on pages that actually contain a diagram. {% endcomment %}
+{% if content contains 'class="mermaid"' %}
 <script src="assets/js/mermaid.min.js"></script>
+{% endif %}
 
 {% if site.google_analytics %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>

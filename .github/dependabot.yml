@@ -1,0 +1,18 @@
+version: 2
+updates:
+  # Front-end libraries vendored into assets/ (see package.json).
+  # After merging an update, run `npm ci && npm run vendor` and commit the result.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: bundler
+    directory: /
+    schedule:
+      interval: weekly
