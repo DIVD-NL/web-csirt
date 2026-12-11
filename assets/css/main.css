@@ -2927,3 +2927,6 @@ table.affected th {
 th.text-left, td.text-left { text-align: left; }
 th.text-center, td.text-center { text-align: center; }
 th.text-right, td.text-right { text-align: right; }
+
+/* Buttons in forms use the site font, like text inputs do */
+form button { font-family: inherit; font-size: 1rem; }

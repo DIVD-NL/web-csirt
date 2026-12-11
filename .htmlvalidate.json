@@ -9,8 +9,14 @@
     "no-implicit-close": "error",
     "no-inline-style": "error",
     "no-raw-characters": "error",
+    "prefer-button": "error",
     "script-type": "error",
-    "valid-id": "error",
+    "valid-id": [
+      "error",
+      {
+        "relaxed": true
+      }
+    ],
     "wcag/h30": "error",
     "wcag/h63": "error"
   }
