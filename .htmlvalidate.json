@@ -10,6 +10,7 @@
     "no-inline-style": "error",
     "no-raw-characters": "error",
     "script-type": "error",
+    "valid-id": "error",
     "wcag/h30": "error",
     "wcag/h63": "error"
   }
