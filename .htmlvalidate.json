@@ -1,4 +1,16 @@
 {
   "root": true,
-  "extends": ["html-validate:standard"]
+  "extends": [
+    "html-validate:standard"
+  ],
+  "rules": {
+    "empty-heading": "error",
+    "no-implicit-button-type": "error",
+    "no-implicit-close": "error",
+    "no-inline-style": "error",
+    "no-raw-characters": "error",
+    "script-type": "error",
+    "wcag/h30": "error",
+    "wcag/h63": "error"
+  }
 }
