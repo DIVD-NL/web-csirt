@@ -9,7 +9,7 @@ Today we are releasing data on a series of critical vulnerabilities we discovere
 In total, we have discovered four vulnerabilities. For the SaaS version, three of the vulnerabilities could also be chained to take full control over all assets of a tenant, starting with an XSS attack.
 In the on-premise platform, a valid user account is required (regardless of the privileges associated with the account), to achieve the same result.
 
-The disclosure process with ITarian was challenging, but the vulnerabilities in the SaaS version and Agent have been patched. The On-Premise version has been end-of-live for over two years and will not be patched. 
+The disclosure process with ITarian was challenging, but the vulnerabilities in the SaaS version and Agent have been patched. The On-Premise version has been end-of-live for over two years and will not be patched.
 
 More details can be found in case [DIVD-2021-00037](/DIVD-2021-00037)
 

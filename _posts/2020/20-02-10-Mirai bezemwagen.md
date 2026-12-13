@@ -8,7 +8,7 @@ excerpt: Een lijst met ruim 500k+ botnet slachtoffers is gepubliceerd / A list o
 	<small><a href='{{ page.url }}#english'>English below</a></small>
 </p>
 
-Het Mirai botnet is een oude bekende. Eind vorig jaar is een aantal keer een grote lijst met systemen gepubliceert die onderdeel waren van het botnet. Wij willen de Nederlandse slachtoffers van dit botnet uit deze lijsten gaan informeren om ze op te kunnen ruimen. Zie ook dit artikel: [https://www.zdnet.com/article/hacker-leaks-passwords-for-more-than-500000-servers-routers-and-iot-devices/](https://www.zdnet.com/article/hacker-leaks-passwords-for-more-than-500000-servers-routers-and-iot-devices/). 
+Het Mirai botnet is een oude bekende. Eind vorig jaar is een aantal keer een grote lijst met systemen gepubliceert die onderdeel waren van het botnet. Wij willen de Nederlandse slachtoffers van dit botnet uit deze lijsten gaan informeren om ze op te kunnen ruimen. Zie ook dit artikel: [https://www.zdnet.com/article/hacker-leaks-passwords-for-more-than-500000-servers-routers-and-iot-devices/](https://www.zdnet.com/article/hacker-leaks-passwords-for-more-than-500000-servers-routers-and-iot-devices/).
 
 Dit is de eerste keer dat we onze pijlen richten op het informeren van echte slachtoffers van een hack i.p.v. het vragen van aandacht voor een eerder gepubliceerde kwetsbaarheid.
 

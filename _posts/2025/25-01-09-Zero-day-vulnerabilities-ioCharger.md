@@ -4,7 +4,7 @@ title: Wilco van Beijnum and Harm van den Brink found 17 vulnerabilities in Ioch
 author: DIVD
 excerpt: "External researcher Wilco van Beijnum and DIVD researcher Harm van der Brink have found 17 vulnerabilities in EV chargers of Iocharger. Limited details released on this website."
 ---
-External researcher Wilco van Beijnum together with DIVD researcher Harm van den Brink have found a total of 17 vulnerabilities applicable to at least all Iocharger AC EV chargers. The vulnerabilities were found in the Iocharger Home and the Iocharger Pedestal models, but the firmware is used in all Iocharger AC models, including those sold as white label solutions under other brands. 
+External researcher Wilco van Beijnum together with DIVD researcher Harm van den Brink have found a total of 17 vulnerabilities applicable to at least all Iocharger AC EV chargers. The vulnerabilities were found in the Iocharger Home and the Iocharger Pedestal models, but the firmware is used in all Iocharger AC models, including those sold as white label solutions under other brands.
 
 Updated firmware is available that fixes 16 of the 17 vulnerabilities. Iocharger does not have a customer facing website where firmware, release notes or security bulletins can be found. Instead it has notified its distributor(s) of the need to update the firmware. Customers who have a Iocharger device, but whose installation is or cannot be updated by a distributor or other service organisation can contact sales@iocharger.com directly for updated firmware.
 

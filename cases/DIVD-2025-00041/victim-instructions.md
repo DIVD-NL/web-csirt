@@ -3,7 +3,7 @@ layout: page
 case: DIVD-2025-00041
 title: Recommendations for individuals whose stolen account credentials were found in Operation Endgame S03E01
 excerpt: This page contains recommendation for individuals that have received a notification from DIVD about a compromised personal credentials found as part of Operation Endgame S03E01
-redirect_from:  
+redirect_from:
 - /DIVD-2025-00041/victim-instructions/
 ---
 This page is a sub page of the case file for case [DIVD-2025-00041 - Victim Notification Operation Endgame S03E01](/DIVD-2025-00041/), which contains the general information about this case.
@@ -19,7 +19,7 @@ The email contains exact details about which credentials were compromised.
 
 ## What does this mean?
 
-Your credentials where likely stolen from from a computer by criminals operating infostealer malware and have been discovered by the Dutch Police in the forth quarter of 2025 as part of Operation Endgame. The criminals either intended to sell these credentials to other criminals or to abuse these accounts to make more victims. 
+Your credentials where likely stolen from from a computer by criminals operating infostealer malware and have been discovered by the Dutch Police in the forth quarter of 2025 as part of Operation Endgame. The criminals either intended to sell these credentials to other criminals or to abuse these accounts to make more victims.
 
 ## What should I do?
 

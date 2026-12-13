@@ -16,7 +16,7 @@ We are not a [CNA of last resort](https://www.cve.org/ResourcesSupport/Glossary?
 
 ## Can you assign a CVE ID for me?
 
-It depends. 
+It depends.
 
 Are you a DIVD researcher or a researcher of csirt.global?
 Yes, we can handle the creation of a CVE ID and publication of the CVE record for you.
@@ -89,12 +89,12 @@ If a vendor fails to acknowledge the receipt of a notification we consider the n
 
 If we feel a vulnerability is significantly critical and the vendor fails to fix the vulnerability within these timelines we will consider the publication of a "product warning". An advisory about the vendor's product to make users aware that the product contains a serious issue including guidance on how to mitigate the issue (usually by taking it offline).
 
-We will only issue a product warning if it is in line with our mission: "We aim to make the digital world safer by reporting vulnerabilities we find in digital systems to the people who can fix them. We have a global reach, but do it Dutch style: open, honest, collaborative, and for free."  
+We will only issue a product warning if it is in line with our mission: "We aim to make the digital world safer by reporting vulnerabilities we find in digital systems to the people who can fix them. We have a global reach, but do it Dutch style: open, honest, collaborative, and for free."
 
 ### Limited disclosure and publication of the CVE record
 
 We will publish limited details of the vulnerability in the CVE records and on the [CVEs section](/cves/) of our website in the following cases:
-* When the vendor issues a fix for the vulnerability, 
+* When the vendor issues a fix for the vulnerability,
 * When the vendor fails to issue a fix for more than 60 / 90 days after (assumed) confirmation of the notification or assumed confirmation.
 * When we deem limited disclosure necessary for the mission of DIVD (e.g. in case of a product warning)
 
@@ -116,7 +116,7 @@ We will only publish the details of a vulnerability if it helps us in our missio
 |----------|-------|
 | Triage | Within 2 weeks after submission |
 | Vendor notification | Within 1 week after successful triage |
-| Vendor acknowledgment | Either 30 days after the vendor is first notified, or when the vendor acknowledges receipt of the notification. Whichever happens first, given that we put enough effort into the notification process. | 
+| Vendor acknowledgment | Either 30 days after the vendor is first notified, or when the vendor acknowledges receipt of the notification. Whichever happens first, given that we put enough effort into the notification process. |
 | Publication of case file | On limited disclosure, publication of a product warning, or when a vendor fails to acknowledge receipt of notification within 30 days. |
 | Product warning | If we feel a vulnerability is significantly critical and the vendor fails to fix the vulnerability within 60 days (software) or 90 days (hardware/firmware) after (assumed) acknowledgment of notification. (When this is in line with our mission.) |
 | Limited disclosure | When the vendor issues a fix, or when the vendor fails to issue a fix within 60 / 90 days after (assumed) notification, or when we deem it necessary for the mission of DIVD. (But only if it does not harm the mission of DIVD.) |

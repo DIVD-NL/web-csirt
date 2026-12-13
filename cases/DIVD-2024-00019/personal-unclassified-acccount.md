@@ -14,7 +14,7 @@ While we don’t know what these passwords belong to, we do know that they have 
 
 ## What does this mean?
 
-What we know for sure is that the combination of your email address and passwords were used by criminals operating a botnet between December 2024 and May 30th 2025. 
+What we know for sure is that the combination of your email address and passwords were used by criminals operating a botnet between December 2024 and May 30th 2025.
 We do not know what systems these credentials belong to or how the criminals obtained them. It could be that these credentials were obtained in a phishing attack, or stolen from your system with malware, but it can also be that these criminals bought a database with credentials from a malicious, third party.
 
 ## What should I do?

@@ -103,7 +103,7 @@ Enforce server-side authorization on the backup/export endpoint so it cannot be 
 - CVE: {% cve CVE-2024-27115 %}
 - Case: {% divd DIVD-2024-00024 %}
 - Discovered by: Wietse Boonstra and Hidde Smit
-- Credits: Discovered by DIVD researchers Wietse Boonstra and Hidde Smit. 
+- Credits: Discovered by DIVD researchers Wietse Boonstra and Hidde Smit.
 - Case lead: Max van der Horst.
 - Products: SOPlanning Online Planning tool (versions < 1.52.02)
 - CVSS: 10.0 (CRITICAL) — vector to be confirmed against the official CVE record.

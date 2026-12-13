@@ -14,7 +14,7 @@ The email contains exact details about which credentials were harvested, and fro
 
 ## What does this mean?
 
-The credentials in the email were stolen by criminals operating the IcedID between at least between the dates mentioned in the email. The criminals either intended to sell these credentials to other criminals or to abuse these accounts to make more victims. 
+The credentials in the email were stolen by criminals operating the IcedID between at least between the dates mentioned in the email. The criminals either intended to sell these credentials to other criminals or to abuse these accounts to make more victims.
 
 ## What should I do?
 

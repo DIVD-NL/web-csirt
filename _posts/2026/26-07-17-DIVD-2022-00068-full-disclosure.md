@@ -51,7 +51,7 @@ The returned configuration includes lines such as network configuration, hostnam
 
 **Suggested actions**
 
-Upgrade to White Rabbit Switch version 6.0.2 or later. 
+Upgrade to White Rabbit Switch version 6.0.2 or later.
 
 ## Unauthenticated OS command injection via showfile.php - CVE-2023-22581
 

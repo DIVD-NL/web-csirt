@@ -2,7 +2,7 @@
 layout: post
 title: Itarian Full disclosure
 author: Hidde Smit
-researchers: 
+researchers:
     - Wietse Boonstra
     - Hidde Smit
 excerpt: "Full disclosure of vulnerabilities discovered in Itarian products"
@@ -76,7 +76,7 @@ Being able to steal cookies exploiting XSS, is caused by the lack of HttpOnly. B
 - Reference: Case {% divd DIVD-2021-00037 %}, {% cve CVE-2022-25152 %}
 - Solution: Itarian on-premise is no longer maintained. Please avoid using Itarian on-premise.
 
-If a malicious actor gains access to the Token session cookie, he can create a procedure, bypass approval and run the procedure. Resulting in all agents running arbitrary code as SYSTEM, which could for example be used during ransomware deployment. 
+If a malicious actor gains access to the Token session cookie, he can create a procedure, bypass approval and run the procedure. Resulting in all agents running arbitrary code as SYSTEM, which could for example be used during ransomware deployment.
 
 The Token session cookie can be retrieved by abusing the XSS vulnerability in the Service Desk module.
 
@@ -132,7 +132,7 @@ Compile a `whoami.dll` with the following content:
 #include "pch.h"
 #include <stdlib.h>
 #include <windows.h>
-  
+
 BOOL WINAPI DllMain(HANDLE hDll, DWORD dwReason, LPVOID lpReserved) {
     if (dwReason == DLL_PROCESS_ATTACH) {
         system("C:\\windows\\SysWOW64\\cmd.exe /c whoami > C:\\windows\\tasks\\whoami.txt");

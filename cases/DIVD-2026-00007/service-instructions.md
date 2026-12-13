@@ -19,7 +19,7 @@ If you have not already done so, send an email to [divd-2026-00007@csirt.divd.nl
 ## What does this mean?
 
 What we know for sure is that combinations of email addresses and passwords that are associated with a service delivered by your organisation were compromised by criminals operating a botnet. They may have used these credentials to access your services, or to resell these accounts to others.
-These credentials where likely obtained by means of information stealing malware. 
+These credentials where likely obtained by means of information stealing malware.
 
 ## What should you do?
 

@@ -39,7 +39,7 @@ This also means that, by definition, we will not process combo lists unless ther
 
 ### How we handle passwords
 
-We believe that the content of the password is often crucial in determining the appropriate response to leaked credentials, but we consider the distribution of plain text passwords to be a significant security risk, as it is inherently unsafe. 
+We believe that the content of the password is often crucial in determining the appropriate response to leaked credentials, but we consider the distribution of plain text passwords to be a significant security risk, as it is inherently unsafe.
 
 We will therefore mask passwords with the following logic:
 * For passwords of 10 or more we will provide the first two and last two characters and replace all other characters with an asterisk.

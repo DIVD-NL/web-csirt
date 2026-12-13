@@ -13,7 +13,7 @@ If you received a notification from us with the subject `Stolen email credential
 ## What does this mean?
 
 What we know for sure is that combinations of email addresses and passwords that are associated with a domain belonging to your organisation were used by criminals operating a botnet. They likely used these credentials or the associated email accounts to interact with their victims, or spread malware or phishing campaigns..
-These credentials where likely obtained by means of information stealing malware. 
+These credentials where likely obtained by means of information stealing malware.
 
 ## What should you do?
 

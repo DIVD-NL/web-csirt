@@ -151,8 +151,8 @@ Upgrade to firmware 2.15 or later. Use prepared statements and input filtering t
 
 - Mennekes firmware 2.15 release notes: [Release_Notes_for_2.15_06.03.2025.pdf](https://www.mennekes.nl/fileadmin/MEN-Deutschland/emobility/04_software/06_smart_premium/Release_Notes_for_2.15_06.03.2025.pdf)
 - DIVD case: [DIVD-2025-00003](https://csirt.divd.nl/DIVD-2025-00003)
-- {% cve CVE-2025-22366 %} 
-- {% cve CVE-2025-22367 %} 
-- {% cve CVE-2025-22368 %} 
-- {% cve CVE-2025-22369 %} 
+- {% cve CVE-2025-22366 %}
+- {% cve CVE-2025-22367 %}
+- {% cve CVE-2025-22368 %}
+- {% cve CVE-2025-22369 %}
 - {% cve CVE-2025-22370 %}
