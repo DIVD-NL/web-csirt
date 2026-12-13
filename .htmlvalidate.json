@@ -4,14 +4,25 @@
     "html-validate:standard"
   ],
   "rules": {
+    "aria-allowed-attr": "error",
+    "aria-hidden-body": "error",
+    "aria-hidden-html": "error",
     "empty-heading": "error",
+    "hidden-focusable": "error",
+    "no-deprecated-aria-attr": "error",
     "no-implicit-button-type": "error",
     "no-implicit-close": "error",
     "no-inline-style": "error",
     "no-raw-characters": "error",
+    "no-redundant-aria-label": "error",
+    "no-redundant-role": "error",
     "no-trailing-whitespace": "error",
     "prefer-button": "error",
+    "prefer-native-element": "error",
+    "presentation-role-style": "error",
     "script-type": "error",
+    "text-content": "error",
+    "unique-landmark": "error",
     "valid-id": [
       "error",
       {
@@ -19,6 +30,11 @@
       }
     ],
     "wcag/h30": "error",
-    "wcag/h63": "error"
+    "wcag/h32": "error",
+    "wcag/h36": "error",
+    "wcag/h37": "error",
+    "wcag/h63": "error",
+    "wcag/h67": "error",
+    "wcag/h71": "error"
   }
 }
