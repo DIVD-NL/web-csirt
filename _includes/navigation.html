@@ -20,7 +20,7 @@
         {%- elsif page.url contains "/faq/" and page.url != "/faq/" -%}
             <span class="logo no-print"><a href="/">Home</a> / <a href="/faq/">FAQ</a> / {{ page.title | capitalize | escape_once }}</span>
         {%- else -%}
-            <span class="logo no-print"><a href="/">Home</a> / {{ page.title | capitalize | escape_once }}</span>
+            <span class="logo no-print"><a href="/">Home</a> / {{ page.title | escape_once }}</span>
         {%- endif -%}
     {%- endif -%}
 </header>

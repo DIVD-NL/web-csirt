@@ -1,4 +1,5 @@
 ---
+title: CVE Numbering Authority
 ---
 # CVE Numbering Authority
 
