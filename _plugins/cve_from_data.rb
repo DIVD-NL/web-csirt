@@ -28,7 +28,7 @@ module CveFromData
               "last_modified_at" => record["cveMetadata"]["dateUpdated"],
               "cve" => id,
               "redirect_from" => "/#{id}/",
-              "title" => record["containers"]["cna"]["title"],
+              "title" => record["containers"]["cna"]["title"] || id,
             )
             page = site.collections["cves"].docs.find { |p| p.basename == "#{id}.md"}
             if page then
