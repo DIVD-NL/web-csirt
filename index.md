@@ -34,7 +34,7 @@ Last 10 posts ...
 {%- for p in cases -%}
 	{%- if p.status == "Open" -%}
 		<li>
-			<a href='{{ p.url }}'>{{ p.title }}</a>
+			<a href="{{ p.url }}">{{ p.title }}</a>
 		</li>
 	{%- endif -%}
 {%- endfor -%}
