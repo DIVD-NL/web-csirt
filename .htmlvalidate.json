@@ -9,13 +9,7 @@
     "aria-hidden-html": "error",
     "attr-case": "error",
     "attr-delimiter": "error",
-    "attr-quotes": [
-      "error",
-      {
-        "style": "any",
-        "unquoted": false
-      }
-    ],
+    "attr-quotes": "error",
     "attribute-boolean-style": "error",
     "attribute-empty-style": "error",
     "autocomplete-password": "error",
