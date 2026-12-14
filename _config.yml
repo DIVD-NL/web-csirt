@@ -7,7 +7,7 @@ paginate_path: "blog/:num/"
 language: nl-nl
 
 title: DIVD CSIRT
-description: "DIVD's research and notification for technical people"
+description: "DIVD's research and notifications for technical people"
 repository: DIVD-NL/sites
 
 timezone: Europe/Amsterdam
