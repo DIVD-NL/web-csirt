@@ -1,4 +1,73 @@
 {
   "root": true,
-  "extends": ["html-validate:standard"]
+  "extends": [
+    "html-validate:standard"
+  ],
+  "rules": {
+    "area-alt": [
+      "error",
+      {
+        "accessible": true
+      }
+    ],
+    "aria-allowed-attr": "error",
+    "aria-hidden-body": "error",
+    "aria-hidden-html": "error",
+    "aria-label-misuse": [
+      "error",
+      {
+        "allowAnyNamable": false
+      }
+    ],
+    "attr-case": "error",
+    "attr-delimiter": "error",
+    "attr-quotes": "error",
+    "attribute-boolean-style": "error",
+    "attribute-empty-style": "error",
+    "autocomplete-password": "error",
+    "doctype-style": "error",
+    "element-case": "error",
+    "empty-heading": "error",
+    "empty-title": "error",
+    "form-dup-name": "error",
+    "hidden-focusable": "error",
+    "input-attributes": "error",
+    "meta-refresh": "error",
+    "no-autoplay": "error",
+    "no-conditional-comment": "error",
+    "no-deprecated-aria-attr": "error",
+    "no-dup-class": "error",
+    "no-implicit-button-type": "error",
+    "no-implicit-close": "error",
+    "no-implicit-input-type": "error",
+    "no-inline-style": "error",
+    "no-raw-characters": "error",
+    "no-redundant-aria-label": "error",
+    "no-redundant-for": "error",
+    "no-redundant-role": "error",
+    "no-self-closing": "error",
+    "no-trailing-whitespace": "error",
+    "no-utf8-bom": "error",
+    "prefer-button": "error",
+    "prefer-native-element": "error",
+    "prefer-tbody": "error",
+    "presentation-role-style": "error",
+    "script-type": "error",
+    "tel-non-breaking": "error",
+    "text-content": "error",
+    "unique-landmark": "error",
+    "valid-id": [
+      "error",
+      {
+        "relaxed": true
+      }
+    ],
+    "wcag/h30": "error",
+    "wcag/h32": "error",
+    "wcag/h36": "error",
+    "wcag/h37": "error",
+    "wcag/h63": "error",
+    "wcag/h67": "error",
+    "wcag/h71": "error"
+  }
 }

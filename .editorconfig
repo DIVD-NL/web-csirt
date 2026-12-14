@@ -1,0 +1,5 @@
+# https://editorconfig.org
+root = true
+
+[*.md]
+trim_trailing_whitespace = true

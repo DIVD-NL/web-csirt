@@ -15,7 +15,7 @@ Lorum Ipsum
 ```
 
 ## Development
-The site is easiest deployed locally with [Docker](https://docker.com). 
+The site is easiest deployed locally with [Docker](https://docker.com).
 
 1. Install Docker
 2. Clone this repository

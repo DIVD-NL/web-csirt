@@ -10,11 +10,11 @@ excerpt: Het Security Meldpunt adviseerd dringend patches uit te rollen en gaat 
 
 ### Nederlands
 
-Op 14 januari bracht Microsoft twee zeer kritieke updates uit met een [CVSS score van .8](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?calculator&version=3.0&vector=(CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C)) voor de Windows 2012, 2012R2, 2016 en 2019 Server platformen. 
+Op 14 januari bracht Microsoft twee zeer kritieke updates uit met een [CVSS score van .8](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?calculator&version=3.0&vector=(CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C)) voor de Windows 2012, 2012R2, 2016 en 2019 Server platformen.
 
 Deze patches verhelpen een kwetsbaarheid in Windows Remote Desktop Gateway (RD Gateway), een concurrent van Citrix. Misbruik van de kwetsbaarheid kan leiden tot onbeschikbaarheid (DoS, Denial of Service) en de mogelijkheid om willekeurige code op het systeem uit te voeren (RCE, Remote Command Execution).
 
-Deze kwetsbaarheden zijn verholpen na het uitvoeren van de updates van Patchtuesday van januari 2020. 
+Deze kwetsbaarheden zijn verholpen na het uitvoeren van de updates van Patchtuesday van januari 2020.
 
 Vandaag is door [@layle_ctf](https://twitter.com/layle_ctf/status/1221514332049113095) gepubliceerd dat het is gelukt om code uit te voeren op het systeem via deze kwetsbaarheid. Dat betekent dat systemen gemakkelijk over te nemen zijn.
 
@@ -24,7 +24,7 @@ Het Security Meldpunt gaat netwerk beheerders van de netwerken waar deze systeme
 De kwetsbaarheid van deze systemen is vastgesteld met behulp van de door [ollypwn op GitHub](https://github.com/ollypwn/BlueGate) gepubliceerde code.
 
 Achtergrond en update info:
-* {% cve CVE-2020-0609 %} 
+* {% cve CVE-2020-0609 %}
 * {% cve CVE-2020-0610 %}
 * [Vulnerability test en Denial of Service POC](https://github.com/ollypwn/BlueGate)
 
@@ -49,7 +49,7 @@ We are going to notify administrators of the vulnerable systems.
 The vulnerability of the systems has been determined using [ollypwn's GitHub code](https://github.com/ollypwn/BlueGate)
 
 Background and patch info:
-* {% cve CVE-2020-0609 %} 
+* {% cve CVE-2020-0609 %}
 * {% cve CVE-2020-0610 %}
 * [Vulnerability test en Denial of Service POC](https://github.com/ollypwn/BlueGate)
 

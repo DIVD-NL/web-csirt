@@ -3,7 +3,7 @@ layout: page
 case: DIVD-2025-00018
 title: Recommendations for personal stolen accounts found in operation Endgame 2.0
 excerpt: This page contains recommendation for individuals that have received a notification from DIVD about a compromised personal credentials found as part of Operation Endgame 2.0
-redirect_from:  
+redirect_from:
 - /DIVD-2025-00018/personal-latrodectus-account/
 - /endgame20_latrodectus
 ---
@@ -16,7 +16,7 @@ The email contains exact details about which credentials were harvested.
 
 ## What does this mean?
 
-The credentials in the email were stolen from the password managers built into browsers by criminals operating the Latrodectus Botnet and have been discovered by the Dutch Police somewhere before the 23 May 2025. The criminals either intended to sell these credentials to other criminals or to abuse these accounts to make more victims. 
+The credentials in the email were stolen from the password managers built into browsers by criminals operating the Latrodectus Botnet and have been discovered by the Dutch Police somewhere before the 23 May 2025. The criminals either intended to sell these credentials to other criminals or to abuse these accounts to make more victims.
 
 ## What should I do?
 

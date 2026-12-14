@@ -8,10 +8,10 @@ On Monday 21 September 2026, the servers in our data centre were compromised. We
 
 # TL;DR
 
-This page contains the the status of our data based ont he final reports that we received from [Melron](https://merlon-security.eu/) and [NVISO](https://www.nviso.eu/) of which we will publish, redacted, versions soon. This should be out last update to this page. 
+This page contains the the status of our data based ont he final reports that we received from [Melron](https://merlon-security.eu/) and [NVISO](https://www.nviso.eu/) of which we will publish, redacted, versions soon. This should be out last update to this page.
 
-The attacker was able to get into our network by breaching our csirt (Zammad) ticket system and becoming root on this server. Because of the way the network is configured exfiltrating data took the attackers time and forced them to upload files to a place where they where served by the Zammad web server. This enabled the forensic team to get an almost complete picture of the data exfiltrated. As data exfiltration was difficult, the attacker had to be selective. 
-Data only ends up in tickets when a party sends an email to csirt@divd.nl or an email address ending in @csirt.divd.nl. 
+The attacker was able to get into our network by breaching our csirt (Zammad) ticket system and becoming root on this server. Because of the way the network is configured exfiltrating data took the attackers time and forced them to upload files to a place where they where served by the Zammad web server. This enabled the forensic team to get an almost complete picture of the data exfiltrated. As data exfiltration was difficult, the attacker had to be selective.
+Data only ends up in tickets when a party sends an email to csirt@divd.nl or an email address ending in @csirt.divd.nl.
 
 In accordance with our [leaked credential policy](/credentials), we never email unmasked passwords. A limited set of credentials belonging to specific organisations was leaked for the following cases:
 * {% divd DIVD-2024-00019 %}
@@ -52,7 +52,7 @@ Below, you’ll find the types of data we hold, both personal (PII) and non-pers
 
 # What data is listed here
 
-It was quite a puzzle to figure out what data we should and shouldn't list here. We want this overview to be honest, but not overly long or complicated. 
+It was quite a puzzle to figure out what data we should and shouldn't list here. We want this overview to be honest, but not overly long or complicated.
 The data listed below is information we believe needs to be investigated to determine whether it was compromised by the attacker. This includes data that may be valuable to the attacker or pose a risk to others if compromised.
 
 Please note:
@@ -81,14 +81,14 @@ Our volunteers are our favourite humans, which is why we start here. Without vol
 
 ## Current picture
 
-Our Jira and Confluence environment was compromised. 
+Our Jira and Confluence environment was compromised.
 * Email addresses: 207 email addresses (including aliases and functional addresses) of volunteers and former volunteers were leaked.
 * Phone numbers: Two phone numbers of volunteers were leaked.
 * Profile pictures: Identifiable profile pictures of seven volunteers were leaked.
 
 Apart from credentials, which have been rotated, there is no evidence that other volunteer data leaked.
 
-For DIVD volunteers (and others), this means that there is only a slightly elevated risk of social engineering. 
+For DIVD volunteers (and others), this means that there is only a slightly elevated risk of social engineering.
 
 # Core business data
 
@@ -106,12 +106,12 @@ Volunteers may be our favourite humans, but DIVD is here to help everybody. “E
 | Proof-of-concept attacks | - | Technical investigation and analysis complete. | - | No indications of compromise found. |
 | Leaked credential dumps | - | Technical investigation and analysis complete. | - | No indications of compromise found. |
 | Masked leaked credential dumps | - | Technical investigation and analysis complete. | - | Masked passwords for a small number of organisations leaked for cases:<br>* {% divd DIVD-2024-00019 %}<br>* {% divd DIVD-2024-00022 %}<br>* {% divd DIVD-2025-00031 %}<br>* {% divd DIVD-2025-00035 %}<br>* {% divd DIVD-2025-00041 %}<br>* {% divd DIVD-2026-00007 %}|
-| Private communication between DIVD researchers and third parties via, for example, email (not via Zammad) | - | Technical investigation and analysis complete.  | Signs of partial or limited data exfiltration found. | No indications of compromise found. | 
+| Private communication between DIVD researchers and third parties via, for example, email (not via Zammad) | - | Technical investigation and analysis complete.  | Signs of partial or limited data exfiltration found. | No indications of compromise found. |
 
 ## Current picture
 
-The server and application hosting our CSIRT Zammad system were completely compromised. Because direct outbound traffic was not possible, we have a fairly complete picture of the data the attacker managed to extract. As data exfiltration was difficult, the attacker had to be selective. 
-Data only ends up in tickets when a party sends an email to csirt@divd.nl or an email address ending in @csirt.divd.nl. 
+The server and application hosting our CSIRT Zammad system were completely compromised. Because direct outbound traffic was not possible, we have a fairly complete picture of the data the attacker managed to extract. As data exfiltration was difficult, the attacker had to be selective.
+Data only ends up in tickets when a party sends an email to csirt@divd.nl or an email address ending in @csirt.divd.nl.
 
 In accordance with our [leaked credential policy](/credentials), we never email unmasked passwords. A limited set of credentials belonging to specific organisations was leaked for the following cases:
 * {% divd DIVD-2024-00019 %}
@@ -135,7 +135,7 @@ The same is true of our scanning signatures, non-weaponised exploits and zero-da
 
 # TCB: Taking care of business
 
-Like any organisation, we have to pay the rent, answer the telephone, pay the occasional bill and keep ourselves organised. This includes the administration, accounting systems and bank account we need to run DIVD. 
+Like any organisation, we have to pay the rent, answer the telephone, pay the occasional bill and keep ourselves organised. This includes the administration, accounting systems and bank account we need to run DIVD.
 
 ## Status
 

@@ -13,7 +13,7 @@ If you received a notification from us with the subject `Your stolen ADFS accoun
 
 ## What does this mean?
 
-What we know for sure is that the combination of your username and passwords in combination with the ADFS server listed in the email were used by criminals operating a botnet as recently as May 2024. 
+What we know for sure is that the combination of your username and passwords in combination with the ADFS server listed in the email were used by criminals operating a botnet as recently as May 2024.
 We do not know how they obtained your username and password. It could be that these credentials were obtained in a phishing attack, or stolen from your system with malware, but it can also be that these criminals bought a database with credentials from a malicious, third party.
 
 ## What should I do?

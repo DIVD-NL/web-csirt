@@ -12,7 +12,7 @@ If you are using Vembu BDR version 3.7.0, 3.9.1 Update 1, 4.2.0 or 4.2.0.1 and h
 
 On the 25th of August we plan to release the full details of the following CVEs:
 * {% cve cve-2021-26471 %},
-* {% cve cve-2021-26472 %}, and 
+* {% cve cve-2021-26472 %}, and
 * {% cve cve-2021-26473 %}
 
 All of these vulnerabilities are unauthenticated remote code execution vulnerabilities.

@@ -11,7 +11,7 @@ excerpt: We have rescanned all servers with a new script and found more vulnerab
 
 ### Nederlands
 
-Vandaag hebben onderzoekers van het DIVD opnieuw alle eerder gescande ssystemen gescanned. Ditmaal is naast het bestaande script wat werkt op basis van het versienummer van OWA ook gescanned met een script van Microsoft wat daadwerkelijk vaststeld of {% cve CVE-2021-26855 %} kan worden misbruikt. 
+Vandaag hebben onderzoekers van het DIVD opnieuw alle eerder gescande ssystemen gescanned. Ditmaal is naast het bestaande script wat werkt op basis van het versienummer van OWA ook gescanned met een script van Microsoft wat daadwerkelijk vaststeld of {% cve CVE-2021-26855 %} kan worden misbruikt.
 
 Op basis van het gecombineerde resultaat van deze twee scripts zijn duizenden extra kwetsbare systemen gevonden. De beheerders van deze kwetsbare systemen worden door ons op de hoogte gesteld.
 
@@ -24,7 +24,7 @@ Voor meer informatie zie: [case DIVD-2021-00001](/DIVD-2021-00001/)
 
 ### English
 
-Today researchers of the DIVD rescanned all previously scanned systems. This time also utilizing a new script that tests if {% cve CVE-2021-26855 %} can actually be exploited in addition to the script that reports based on the version number of OWA. 
+Today researchers of the DIVD rescanned all previously scanned systems. This time also utilizing a new script that tests if {% cve CVE-2021-26855 %} can actually be exploited in addition to the script that reports based on the version number of OWA.
 
 Based on the combined result of these two scripts we have found thousands of new vulnerable servers.
 

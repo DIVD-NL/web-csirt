@@ -2,7 +2,7 @@
 layout: post
 title: SmarterTrack Full disclosure
 author: Finn van der Knaap
-researchers: 
+researchers:
     - Wietse Boonstra
     - Finn van der Knaap
 excerpt: "Full disclosure of vulnerabilities we discovered in SmarterTrack"

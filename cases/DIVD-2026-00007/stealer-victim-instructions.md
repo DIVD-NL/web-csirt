@@ -3,7 +3,7 @@ layout: page
 case: DIVD-2026-00007
 title: Recommendations for individuals whose stolen account credentials were found in Operation Endgame S03E03 or S03E4
 excerpt: This page contains recommendation for individuals that foudn out that their personal credentials where compromised by stealer malware
-redirect_from:  
+redirect_from:
 - /DIVD-2026-00007/stealer-victim-instructions/
 ---
 This page is a sub page of the case file for case [DIVD-2026-00007 - ictim Notification Operation Endgame S03 & S04](/DIVD-2026-00007/), which contains the general information about this case.
@@ -14,7 +14,7 @@ If you are reading this it probably means that your data was found in the datase
 
 ## What does this mean?
 
-Your credentials where likely stolen from from a computer by criminals operating infostealer malware like [StealC](https://malpedia.caad.fkie.fraunhofer.de/details/win.stealc). The criminals either intended to sell these credentials to other criminals or to abuse these accounts to make more victims. 
+Your credentials where likely stolen from from a computer by criminals operating infostealer malware like [StealC](https://malpedia.caad.fkie.fraunhofer.de/details/win.stealc). The criminals either intended to sell these credentials to other criminals or to abuse these accounts to make more victims.
 
 ## What should I do?
 

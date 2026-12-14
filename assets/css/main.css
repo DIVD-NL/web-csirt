@@ -2923,3 +2923,10 @@ table.affected th {
     font-style: italic;
   }
 }
+/* Table cell alignment; kramdown emits inline styles, which the CSP blocks (see _plugins/inline_styles.rb) */
+th.text-left, td.text-left { text-align: left; }
+th.text-center, td.text-center { text-align: center; }
+th.text-right, td.text-right { text-align: right; }
+
+/* Buttons in forms use the site font, like text inputs do */
+form button { font-family: inherit; font-size: 1rem; }

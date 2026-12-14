@@ -17,7 +17,7 @@ Tijdens onderzoek naar deze campagne is een onderzoeker van een partner organisa
 
 Het DIVD CSIRT heeft van de onderzoeker het Nederlandse deel van deze lijsten ontvangen met als doel de slachtoffers op de hoogte te brengen.
 
-Wij gaan, in de komende dagen,  aan ieder van de email adressen op de lijst een mailtje sturen zodat de slachtoffers op de hoogte zijn van het lek. 
+Wij gaan, in de komende dagen,  aan ieder van de email adressen op de lijst een mailtje sturen zodat de slachtoffers op de hoogte zijn van het lek.
 
 Voor meer informatie zie: [case DIVD-2020-00013](/DIVD-2020-00013/)
 

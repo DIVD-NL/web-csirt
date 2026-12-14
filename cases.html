@@ -20,9 +20,9 @@ title: Cases
 {%- endfor -%}
 
 <div class="sidebar">
-	<button class="yearBtn active">Timeline</button>
+	<button type="button" class="yearBtn active">Timeline</button>
 	{% for y in years -%}
-		<button class="yearBtn">{{ y }}</button>
+		<button type="button" class="yearBtn">{{ y }}</button>
 	{% endfor -%}
 </div>
 
@@ -37,7 +37,7 @@ title: Cases
 		  	{%- assign year = year | to_integer -%}
 		  	{%- if year == selected_year -%}
 				<div class="caseitem">
-				<h3><a href="{{ p.url }}">{{ p.title }}</a><em>
+				<h3><a href="{{ p.url }}">{{ p.title | escape_once }}</a><em>
 				    	{%- if p.author[0] -%}
 				    		{%- assign first = true -%}
 				    		{%- for case_author in p.author -%}
@@ -73,7 +73,7 @@ title: Cases
 		  	{%- assign year = year | to_integer -%}
 		  	{%- if year == selected_year -%}
 				<div class="caseitem">
-				<h3><a href="{{ p.url }}">{{ p.title }}</a><em>
+				<h3><a href="{{ p.url }}">{{ p.title | escape_once }}</a><em>
 				    	{%- if p.author[0] -%}
 				    		{%- assign first = true -%}
 				    		{%- for case_author in p.author -%}
@@ -114,5 +114,5 @@ title: Cases
 {%- include timeline_cases.html -%}
 </div>
 
-<script type="text/javascript" src="{{ "/assets/js/cases.js" | relative_url }}"></script>
+<script src="{{ "/assets/js/cases.js" | relative_url }}"></script>
 

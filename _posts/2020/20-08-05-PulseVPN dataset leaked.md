@@ -12,7 +12,7 @@ redirect_from:
 
 ### Nederlands
 
-Een datadump met informatie over meer dan 900 waarschijnlijk gecompromitteerde Pulse VPN systemen is publiek gemaakt. Deze dump bevat o.a. gebruikersnamen met wachtwoord hashes en plain tekst wachtwoorden. DIVD heeft toegang tot deze dataset en de taak op zich genomen om beheerders van gecompromitteerde Nederlandse IP adressen te waarschuwen. 
+Een datadump met informatie over meer dan 900 waarschijnlijk gecompromitteerde Pulse VPN systemen is publiek gemaakt. Deze dump bevat o.a. gebruikersnamen met wachtwoord hashes en plain tekst wachtwoorden. DIVD heeft toegang tot deze dataset en de taak op zich genomen om beheerders van gecompromitteerde Nederlandse IP adressen te waarschuwen.
 
 ZDNet heeft een [artikel gepubliceerd](https://www.zdnet.com/article/hacker-leaks-passwords-for-900-enterprise-vpn-servers/) over deze dump.
 

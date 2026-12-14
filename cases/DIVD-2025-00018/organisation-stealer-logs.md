@@ -13,7 +13,7 @@ This page is a sub page of the case file for case [DIVD-2025-00018 - Victim Noti
 
 Part of the information obtained by law enforcement is information from [stealer logs](https://socradar.io/stealer-logs-everything-you-need-to-know/). Log files that contain account credentials obtained from devices by specialised infomation stealer malware (infostelaers). These stealers logs contain a username, a (obfuscated) password, the url the password relates to as well as a date (and sometime time) the credentials where stolen.
 
-DIVD is performing victim notification on this dataset, in line with our [stolen credentials](/credentials) policy. 
+DIVD is performing victim notification on this dataset, in line with our [stolen credentials](/credentials) policy.
 
 ## What does this mean?
 

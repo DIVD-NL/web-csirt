@@ -59,7 +59,7 @@
 				{%- else -%}
 					{%- assign post = "-> ?" -%}
 				{%- endif %}
-				{{ c.title | remove: ':' }}, {{ c.start|date: "%e %b %Y" }} {{ post }} ({{caseDuration}}) :{{ barStart | date: "%Y-%m-%d" }}, {{ barEnd | date: "%Y-%m-%d" }}
+				{{ c.title | remove: ':' | escape_once }}, {{ c.start|date: "%e %b %Y" }} {{ post }} ({{caseDuration}}) :{{ barStart | date: "%Y-%m-%d" }}, {{ barEnd | date: "%Y-%m-%d" }}
 	    {%- endif -%}
 		{%- endfor -%}
 </div>

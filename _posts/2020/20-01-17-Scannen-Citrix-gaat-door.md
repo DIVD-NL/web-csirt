@@ -16,13 +16,13 @@ Waarom?
 
 We willen nadrukkelijk melden aan iedereen die een bericht heeft gehad van een ongemitigeerd system, dat dit systeem waarschijnlijk al is overgenomen en dat het wenselijk is het system te onderzoeken (mogelijk met behulp van [deze informatie](/2020/01/15/How-to-check-your-Citrix-gateway/)).
 
-We gaan weer aan de slag! 
+We gaan weer aan de slag!
 
 <hr>
 
-### <a href="#"></a>English
+### English
 
-Yesterday [I reported](/2020/01/16/Terug-bij-af/) that we would stop scanning for vulnerable Citrix ADC's. [This article](https://www.ncsc.nl/actueel/nieuws/2020/januari/16/door-citrix-geadviseerde-mitigerende-maatregelen-niet-altijd-effectief) by the Dutch NCSC was at the basis of this discussion ([translation by google](https://translate.google.com/translate?hl=&sl=auto&tl=en&u=https%3A%2F%2Fwww.ncsc.nl%2Factueel%2Fnieuws%2F2020%2Fjanuari%2F16%2Fdoor-citrix-geadviseerde-mitigerende-maatregelen-niet-altijd-effectief)). 
+Yesterday [I reported](/2020/01/16/Terug-bij-af/) that we would stop scanning for vulnerable Citrix ADC's. [This article](https://www.ncsc.nl/actueel/nieuws/2020/januari/16/door-citrix-geadviseerde-mitigerende-maatregelen-niet-altijd-effectief) by the Dutch NCSC was at the basis of this discussion ([translation by google](https://translate.google.com/translate?hl=&sl=auto&tl=en&u=https%3A%2F%2Fwww.ncsc.nl%2Factueel%2Fnieuws%2F2020%2Fjanuari%2F16%2Fdoor-citrix-geadviseerde-mitigerende-maatregelen-niet-altijd-effectief)).
 
 After discussion with my colleagues at the Security Hotline and [DIVD](https://www.divd.nl) we decided to go on with scanning and notifying.
 

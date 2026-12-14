@@ -4,7 +4,7 @@ title: Full disclosure on our hack
 excerpt: THis page contains the full report of the foresic investigation after our hack
 redirect_from:  /DIVD-2026-00014/full_disclosure/
 ---
-Security people always say it's not a matter of if, but when you get hacked. 
+Security people always say it's not a matter of if, but when you get hacked.
 
 In September 2026, after almost seven years of finding vulnerabilities in other people's systems and warning them, we became the hackers that got hacked.
 

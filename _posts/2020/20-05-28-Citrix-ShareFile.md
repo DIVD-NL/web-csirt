@@ -10,7 +10,7 @@ excerpt:  Citrix ShareFile servers bevatten een ernstig lek waarmee een aanvalle
 
 ### Nederlands
 
-Op 5 mei heeft Citrix klanten die gebruik maken van de Citrix ShareFile oplossing gewaarschuwd over drie kwetsbaarheden in dit product en hiervoor patches en een mitigatie [beschikbaar](https://support.citrix.com/article/CTX269341) gesteld. 
+Op 5 mei heeft Citrix klanten die gebruik maken van de Citrix ShareFile oplossing gewaarschuwd over drie kwetsbaarheden in dit product en hiervoor patches en een mitigatie [beschikbaar](https://support.citrix.com/article/CTX269341) gesteld.
 
 Citrix heeft geen technisch inhoudelijke mededelingen gedaan over de verholpen kwetsbaarheden, maar onderzoek van [Dimitri van de Giessen](https://twitter.com/DimitriNL) wijst erop dat een van de kwetsbaarheden is ontstaan omdat Citrix gebruik gemaak heeft van een oude Ajax component met een kwetsbaarheid die het een aanvaller mogelijk maakt vertrouwelijke bestanden te lezen.
 
@@ -22,7 +22,7 @@ Voor meer en actuele informatie en advies zie onze [case pagina](/DIVD-2020-0000
 
 ### English
 
-On May 5th Citrix has informed customers that use the Citrix ShareFile solution of three vulnerabilities in this product and has made patches and mitigation tools [available](https://support.citrix.com/article/CTX269341) to adress them. 
+On May 5th Citrix has informed customers that use the Citrix ShareFile solution of three vulnerabilities in this product and has made patches and mitigation tools [available](https://support.citrix.com/article/CTX269341) to adress them.
 
 Citrix has not disclosed technical details about these vulnerabilities, but researcher [Dimitri van de Giessen](https://twitter.com/DimitriNL) has published that at least one of the vulnerabilities is the result of the use of an outdated Ajax component with a vulnerability that allow an attacker to access confidential files.
 

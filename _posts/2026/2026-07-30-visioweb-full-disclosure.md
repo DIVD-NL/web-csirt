@@ -53,7 +53,7 @@ Consumers should therefore treat the confirmed prototype pollution as the concre
 
 - CVE reserved: 2022-11-08
 - CVE published: 2023-02-20
-- CVE Full disclosure: 2026-07-30 
+- CVE Full disclosure: 2026-07-30
 
 ## More information
 

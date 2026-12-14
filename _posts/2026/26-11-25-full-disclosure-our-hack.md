@@ -4,7 +4,7 @@ title: Full disclosure, especially when it is us
 author: DIVD
 excerpt: "We are publishing the full technical details of our hack"
 ---
-Security people always say it's not a matter of if, but when you get hacked. 
+Security people always say it's not a matter of if, but when you get hacked.
 
 In September 2026, after almost seven years of finding vulnerabilities in other people's systems and warning them, we became the hackers that got hacked.
 
