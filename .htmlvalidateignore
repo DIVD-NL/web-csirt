@@ -1,0 +1,3 @@
+# Template stubs, CI removes them before building
+_site/cases/DIVD-3000-*
+_site/cves/CVE-3000-*

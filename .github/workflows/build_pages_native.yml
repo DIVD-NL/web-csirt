@@ -20,16 +20,18 @@ jobs:
       - name: Install ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.0' 
+          ruby-version: '4.0'
           bundler-cache: true
       - name: Install python
         uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - name: Install node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
       - name: install prerequisites
-        run:  pip3 install html5validator requests && gem install --no-document html-proofer
-      - name: install prerequisites
-        run:  pip3 install requests 
+        run:  pip3 install requests && npm ci
       - name: Update external content
         run:  ./update.sh
       - name: Clean up stubs

@@ -6,6 +6,8 @@
 .DS_Store
 Gemfile.lock
 vendor/
+node_modules/
+venv/
 _site/
 .env
 _team/
