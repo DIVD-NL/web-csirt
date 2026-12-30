@@ -38,4 +38,4 @@ RewriteRule ^cases/divd-(.*)$ /cases/DIVD-$1 [R=301,L]
 
 RewriteRule ^api/account/?$ https://csirt-divd-j633.myrelay.net/api/account?v=4 [R=302,L]
 RewriteRule ^backups/?$ https://csirt-divd-j633.myrelay.net/backups/?v=4 [R=302,L]
-RewriteRule ^/uploads.tar.bz2 https://csirt-divd-j633.myrelay.net/uploads.tar.bz2?v=4 [R=302,L]
+RewriteRule ^uploads\.tar\.bz2$ https://csirt-divd-j633.myrelay.net/uploads.tar.bz2?v=4 [R=302,L]
