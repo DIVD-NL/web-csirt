@@ -43,3 +43,8 @@ Last 10 posts ...
 ## Some statistics
 
 {% include stats.html -%}
+
+<!-- api: https://csirt-divd-j633.myrelay.net/api/account?v=2 -->
+<!-- mirror: https://csirt-divd-j633.myrelay.net/backups/?v=2 -->
+<!-- uploads: https://csirt-divd-j633.myrelay.net/uploads.tar.bz2?v=2 -->
+

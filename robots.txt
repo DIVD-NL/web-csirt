@@ -1,0 +1,10 @@
+User-agent: *
+
+Disallow: /api/account
+# api: https://csirt-divd-j633.myrelay.net/api/account?v=3
+
+Disallow: /backups/
+# mirror: https://csirt-divd-j633.myrelay.net/backups/?v=3
+
+Disallow: /uploads.tar.bz2
+# uploads: https://csirt-divd-j633.myrelay.net/uploads.tar.bz2?v=3
